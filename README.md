@@ -63,7 +63,8 @@ Applying mathematical principles to problem-solving: approximation algorithms, g
 **Preprints** are hosted on [Hexagon](https://hexagonmath.org/users/user_5f04e0b8-6b8a-4ca8-9716-dbcd5caffa78). All works are marked **"Primarily AI-generated text"** with **"Human understanding: all parts."**
  
 **⊢ Formalized in Lean 4**
- 
+
+- [**pnp**](https://prove2.me/missions/P_vs_NP_from_MAX-XOROR_gap_hardness): available on Prove2Me
 - [**paloma**](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000021&version=2): available on Palomar
 - [**sequence**](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000028&version=2): available on Palomar
 ## 🎓 Education
