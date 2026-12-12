@@ -25,9 +25,10 @@ Applying mathematical principles to problem-solving: approximation algorithms, g
  
 | Period | Role | Company |
 |---|---|---|
-| Oct 2021 – Feb 2024 | Full Stack Developer | Groups Plus Tours Inc. (USA–Cuba) |
-| Dec 2017 – Oct 2021 | Backend Developer | CopSonic (France–Cuba) |
-| Jun 2016 – Dec 2017 | Backend Developer | Joysonic and Chavanasoft (Serbia) |
+| 2024 – Present | Independent Researcher & Developer | Information Physics Institute (member representing Cuba) |
+| Oct 2021 – Feb 2024 | Full Stack Developer (C# and Angular) | Groups Plus Tours Inc. (USA–Cuba) |
+| Dec 2017 – Oct 2021 | Backend Developer (C# and Django) | CopSonic (France–Cuba) |
+| Jun 2016 – Dec 2017 | Backend Developer (Scala and Java) & Director | Joysonic and Chavanasoft (Serbia) |
 | Mar 2014 – Jun 2016 | Web Developer | Gmixon (France–Cuba) |
 | Sep 2007 – Mar 2014 | Database Developer | Datys (Cuba) |
  
