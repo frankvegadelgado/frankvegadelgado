@@ -51,7 +51,6 @@ Applying mathematical principles to problem-solving: approximation algorithms, g
 | **esperanza** | [pypi.org/project/esperanza](https://pypi.org/project/esperanza/) | ![PyPI](https://img.shields.io/pypi/v/esperanza?label=) |
 | **siriaisa** | [pypi.org/project/siriaisa](https://pypi.org/project/siriaisa/) | ![PyPI](https://img.shields.io/pypi/v/siriaisa?label=) |
 | **furones** | [pypi.org/project/furones](https://pypi.org/project/furones/) | ![PyPI](https://img.shields.io/pypi/v/furones?label=) |
-| **satypy** | [pypi.org/project/satypy](https://pypi.org/project/satypy/) | ![PyPI](https://img.shields.io/pypi/v/satypy?label=) |
  
 ## 🧪 Experiments
  
